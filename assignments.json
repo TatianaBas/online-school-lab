@@ -1,0 +1,17 @@
+[
+  {
+    "assignment_id": "assignment-01",
+    "allowed_template": "from typing import Iterable\n\ndef solve(items: Iterable[int]) -> int:\n    return sum(items)\n",
+    "requirements": [
+      "Наличие функции solve",
+      "Возврат результата без печати"
+    ]
+  },
+  {
+    "assignment_id": "assignment-02",
+    "allowed_template": "def main() -> None:\n    ...\n",
+    "requirements": [
+      "Наличие точки входа main"
+    ]
+  }
+]

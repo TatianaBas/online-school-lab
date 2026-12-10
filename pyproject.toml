@@ -13,6 +13,7 @@ dependencies = []
 [project.optional-dependencies]
 dev = [
     "pytest>=8.0",
+    "mypy>=1.10",
 ]
 
 [tool.setuptools.packages.find]
@@ -21,3 +22,15 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src/school_lab"]
+strict = true
+warn_unused_configs = true
+show_error_codes = true
+
+[tool.pyright]
+include = ["src/school_lab"]
+pythonVersion = "3.11"
+typeCheckingMode = "strict"
